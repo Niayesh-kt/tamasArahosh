@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>تماس با اراهوش ویرا</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600&display=swap');
+
+        * { margin:0; padding:0; box-sizing:border-box; font-family: 'Vazirmatn', sans-serif; }
+
+        body {
+          background: #F4F4F4;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          min-height: 100vh;
+          overflow: hidden;
+          position: relative;
+          color: #0A5152;
+        }
+
+.container {
+  flex: 1; /* کارت اصلی فضای وسط صفحه رو می‌گیره */
+}
+
+        /* کارت اصلی */
+        .container {
+          position: relative;
+          background-color: #fff;
+          border-radius: 1rem;
+          box-shadow: 0 1rem 2rem rgba(0,0,0,0.15);
+          padding: 2rem;
+          width: 90%;
+          max-width: 500px;
+          text-align: center;
+          z-index: 3;
+          display: flex;
+          flex-direction: column;
+          opacity: 0;
+          transform: translateY(3vh);
+          animation: fadeInUp 1s ease forwards;
+          margin: auto;
+        }
+
+        @keyframes fadeInUp { to { opacity:1; transform:translateY(0);} }
+
+        h1 { font-size:1.8rem; margin-bottom:1.5rem; }
+        .contact-item { margin-bottom:1rem; }
+
+        a {
+          display: inline-block;
+          background-color:#0A5152;
+          color:#F4F4F4;
+          padding:0.8rem 1.5rem;
+          border-radius:0.5rem;
+          text-decoration:none;
+          margin:0.5rem 0;
+          transition:0.3s;
+          font-size:1rem;
+        }
+        a:hover { background-color:#074244; }
+
+        .theme-toggle {
+          background-color: #0A5152;
+          color: #F4F4F4;
+          border: none;
+          padding:0.8rem 1.5rem;
+          border-radius: 0.5rem;
+          cursor: pointer;
+          font-size:1rem;
+          margin-top:1.5rem;
+          align-self: flex-start;
+        }
+
+        body.dark {
+          background: #0A5152;
+          color: #F4F4F4;
+        }
+        body.dark .container { background: #124C4D; }
+        body.dark .theme-toggle { background:#F4F4F4; color:#0A5152; }
+
+        /* خطوط سیم کشی */
+        .circuit {
+          position: absolute;
+          top:0;
+          left:0;
+          width:100%;
+          height:100%;
+          z-index:0;
+          pointer-events: none;
+        }
+
+        /* خطوط اصلی */
+        .line {
+          position: absolute;
+          background: rgba(10,81,82,0.25);
+          border-radius:2px;
+          overflow:hidden;
+        }
+
+        /* نور متحرک داخل خط */
+                .glow {
+          position: absolute;
+          width:6px;
+          height:6px;
+          background:#0FF;
+          box-shadow:0 0 8px #0FF, 0 0 15px #0FF;
+          border-radius:50%;
+        }
+
+
+        /* افقی و عمودی */
+        @keyframes moveLine { 0%{left:-0.5rem;} 100%{left:100%;} }
+
+        /* متن متحرک لوگو */
+        .logo-banner {
+          position: absolute;
+          top:10%;
+          left:0;
+          width:200%;
+          display:flex;
+          gap:1rem;
+          z-index:1;
+          font-size:5rem;
+          font-weight:600;
+          color: rgba(10,81,82,0.15);
+          white-space: nowrap;
+          animation: scrollLogo 25s linear infinite;
+        }
+
+        @keyframes scrollLogo {
+          0% { transform: translateX(0); }
+          100% { transform: translateX(-50%); }
+        }
+
+        /* ریسپانسیو موبایل */
+        @media(max-width: 480px){
+          .container{ width: 90%; padding: 1.5rem; }
+          h1{ font-size:1.6rem; }
+          a{ font-size:1rem; padding:0.6rem 1.2rem; }
+          .theme-toggle{ font-size:1rem; padding:0.6rem 1.2rem; }
+          .logo-banner{ font-size:2rem; }
+          .line{ opacity:0.3; }
+        }
+
+        @keyframes moveX { from{transform:translateX(0);} to{transform:translateX(var(--dist));} }
+        @keyframes moveY { from{transform:translateY(0);} to{transform:translateY(var(--dist));} }
+    </style>
+</head>
+<body>
+
+<div class="circuit" id="circuit"></div>
+
+<div class="logo-banner">
+    <span>آراهوش ویرا</span>
+    <span>آراهوش ویرا</span>
+    <span>آراهوش ویرا</span>
+    <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span> <span>آراهوش ویرا</span>
+    <span>آراهوش ویرا</span>
+</div>
+
+<div class="container">
+    <h1>تماس با آراهوش ویرا</h1>
+    <div class="contact-item">
+        <a href="https://t.me/tida_Arahoosh" target="_blank">ارتباط با پشتیبانی در تلگرام 💬</a>
+    </div>
+    <div class="contact-item">
+        <p>📞 +98-9015094432</p>
+    </div>
+    <div class="contact-item">
+        <a href="https://www.instagram.com/arahoosh_vira" target="_blank">صفحه رسمی اینستاگرام ما</a>
+    </div>
+    <div class="contact-item">
+        <p>📍 مشهد، آزاده ۱۶</p>
+    </div>
+    <a href="mailto:support@arahushvira.com">ارسال ایمیل ✉️</a>
+
+    <button class="theme-toggle" onclick="toggleTheme()">تغییر تم</button>
+</div>
+
+<script>
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+    }
+
+    // ایجاد خطوط سیم کشی گسترده
+    const circuit = document.getElementById('circuit');
+    const numPaths = 40;
+
+    for(let i=0;i<numPaths;i++){
+      const x = Math.random()*window.innerWidth;
+      const y = Math.random()*window.innerHeight;
+      const w = 100 + Math.random()*200;
+      const h = 2;
+      const dir = Math.random()>0.5?'h':'v';
+
+      const line = document.createElement('div');
+      line.classList.add('line');
+      line.style.left = x+'px';
+      line.style.top = y+'px';
+      if(dir==='h'){ line.style.width = w+'px'; line.style.height = h+'px'; }
+      else{ line.style.width = h+'px'; line.style.height = w+'px'; }
+      circuit.appendChild(line);
+
+      // نور روی خط
+      const glow = document.createElement('div');
+      glow.classList.add('glow');
+      glow.style.left = x+'px';
+      glow.style.top = y+'px';
+      glow.style.animationDuration = (2+Math.random()*3)+'s';
+      if(dir==='h'){ glow.style.setProperty('--dist', w+'px'); glow.style.animation=`moveX ${2+Math.random()*3}s linear infinite alternate`; glow.style.top=(y-2)+'px'; }
+      else{ glow.style.setProperty('--dist', w+'px'); glow.style.animation=`moveY ${2+Math.random()*3}s linear infinite alternate`; glow.style.left=(x-2)+'px'; }
+      circuit.appendChild(glow);
+    }
+</script>
+
+</body>
+</html>
